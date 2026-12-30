@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import profileImage from './assets/profile.png'
 import './App.css'
 
 const currentYear = new Date().getFullYear()
@@ -101,22 +102,19 @@ function App() {
 
       <main>
         <section className="hero section" id="home">
-          <p className="eyebrow">Intelligent Automation · Data · AI</p>
-          <h1>Mohith Kalsapura Shamasundar</h1>
-          <p className="hero-copy">
-            Building practical AI, automation, and analytics solutions that connect
-            technology with measurable business outcomes.
-          </p>
-          <div className="hero-actions">
-            <a className="button primary" href="#experience">View experience</a>
-            <a
-              className="button secondary"
-              href="https://github.com/mohithdasgowda007-oss"
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub
-            </a>
+          <div className="hero-content">
+            <p className="eyebrow">Intelligent Automation · Data · AI</p>
+            <h1>Mohith Kalsapura Shamasundar</h1>
+            <p className="hero-copy">
+              Building practical AI, automation, and analytics solutions that connect
+              technology with measurable business outcomes.
+            </p>
+            <div className="hero-actions">
+              <a className="button primary" href="#experience">View experience</a>
+            </div>
+          </div>
+          <div className="profile-frame">
+            <img src={profileImage} alt="Mohith Kalsapura Shamasundar" />
           </div>
           <div className="hero-stats">
             <div><strong>40–60%</strong><span>cycle-time reduction</span></div>
@@ -170,17 +168,9 @@ function App() {
           <p className="section-label">Connect</p>
           <h2>Let’s connect</h2>
           <p>
-            View my repositories or connect with me through LinkedIn.
+            Connect with me through LinkedIn.
           </p>
           <div className="hero-actions">
-            <a
-              className="button primary"
-              href="https://github.com/mohithdasgowda007-oss"
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub
-            </a>
             <a
               className="button secondary"
               href="https://www.linkedin.com/in/mohith-kalsapura-shamasundar"
